@@ -10,7 +10,7 @@ JSON compliant to GeoJSON standard (see: http://geojson.org)
 
 ```js
 {
-  "type": "Polygone",
-  "bbox": [Number, Number, Number, Number]
+  "type": "Point",
+  "coordinates": [Number, Number]
 }
 ```
